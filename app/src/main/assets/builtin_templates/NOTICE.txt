@@ -1,0 +1,4 @@
+Built-in workflow templates are derived from Comfy Workbench
+(https://github.com/Mimikkoro1/comfy-workbench-android), licensed GPL-3.0.
+They are bundled here as workflow data; keep the upstream attribution and
+GPL-3.0 obligations if this app is distributed.

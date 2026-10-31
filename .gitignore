@@ -1,0 +1,25 @@
+# Build outputs
+.gradle/
+.kotlin/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Local machine configuration and signing material
+local.properties
+keystore.properties
+*.jks
+*.keystore
+
+# IDE and scratch artifacts
+.idea/
+*.iml
+.tmp_*
+.acceptance/
+__pycache__/
+
+# Packages
+*.apk
+*.aab

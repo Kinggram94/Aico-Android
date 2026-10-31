@@ -1,0 +1,3 @@
+Portions of the liquid-glass tab bar and drag/press motion are adapted from
+Kyant0/AndroidLiquidGlass (Apache License 2.0).
+https://github.com/Kyant0/AndroidLiquidGlass

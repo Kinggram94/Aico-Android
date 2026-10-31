@@ -1,0 +1,13 @@
+{
+  "date": "2026-10-29",
+  "source": "Aico-Android/mockups/aico-ui-v1/index.html",
+  "method": "Local HTML/CSS/SVG high-fidelity mockup rendered with Qoder browser-use; no external assets or network imagery.",
+  "artwork": "Inline synthetic SVG demonstration artwork authored for these mockups.",
+  "files": [
+    "01-aico-chat.png",
+    "02-comfy-workflows.png",
+    "03-comfy-tasks-gallery.png",
+    "04-library-settings-light.png"
+  ],
+  "scope": "Static browser mockups, not Android emulator or hardware evidence."
+}
